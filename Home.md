@@ -7,7 +7,7 @@ The present wiki contains the documentation of the project.
 
 ## Contents
 * Instance weighting
-  * Kernel Mean Matching (KMM).
+  * [Kernel Mean Matching (KMM).](https://github.com/Steefano/transfer/wiki/Kernel-Mean-Matching)
   * Kullback-Leibler Importance Estimation Procedure (KLIEP).
   * 2-Stage Weighting for Multi-Source Domain Adaptation (2SW-MDA).
 * Feature transformation
