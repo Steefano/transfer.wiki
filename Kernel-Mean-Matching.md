@@ -3,10 +3,10 @@
 
 * [Class](#class)
 * [Methods](#methods)
-  * [fit](##fit)
-  * [fit_predict](##fit_predict)
+  * [fit](#fit)
+  * [fit_predict](#fit_predict)
 * [Attributes](#attributes)
-  * [weights_](##weights_)
+  * [weights_](#weights_)
 
 # Class
 ```
